@@ -40,6 +40,14 @@
 
 ---
 
+## 🏅 Certifications
+
+| 자격증 | 발급기관 | 취득일 |
+| :--- | :--- | :--- |
+| SQLD (SQL 개발자) | 한국데이터산업진흥원 | 2026.12.04 |
+
+---
+
 # 🚀 Projects
 
 ## [🏦 BNK 금융상품 통합 관리 서비스](https://github.com/whdqhd4149/busan-bank-project1-team3)
